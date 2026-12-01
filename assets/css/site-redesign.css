@@ -120,7 +120,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-social .social-link { display: flex; align-items: center; justify-content: center; width: 24px; height: 24px; line-height: 1; }
 .hero-social .social-link i { display: block; line-height: 1; }
 .substack-logo { display: inline-block; width: 1em; height: 1em; background-color: currentColor; -webkit-mask: url("/assets/icons/substack.svg") center / contain no-repeat; mask: url("/assets/icons/substack.svg") center / contain no-repeat; }
+.youtube-logo { display: inline-block; width: 1em; height: 1em; background-color: currentColor; -webkit-mask: url("/assets/icons/youtube.svg") center / contain no-repeat; mask: url("/assets/icons/youtube.svg") center / contain no-repeat; }
 .hero-social .substack-mark { font-size: 1.25rem; }
+.hero-social .youtube-mark { font-size: 1.25rem; }
 .legacy-home-hero .hero-actions .btn { background: rgba(42,48,55,.62); border: 1px solid rgba(255,255,255,.9); color: #fff; }
 .legacy-home-hero .hero-actions .btn-danger, .legacy-home-hero .hero-actions .btn:hover { background: #fff; color: var(--gc-dark); }
 .hero-social a:focus-visible, .hero-actions a:focus-visible { outline-color: #fff; }
@@ -128,7 +130,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .contact-primary-link { display: inline-block; font: inherit; font-weight: 600; overflow-wrap: anywhere; margin-bottom: 1rem; }
 .social-link-list { display: block; margin-top: 1rem; }
 .social-link-list a { display: grid; grid-template-columns: 40px minmax(0,1fr); gap: .85rem; align-items: center; min-height: 44px; margin-bottom: 1rem; }
-.social-link-list i, .social-link-list .substack-list-mark { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; font-size: 1.3rem; color: var(--gc-blue); background: var(--gc-soft); border-radius: 50%; }
+.social-link-list i, .social-link-list .substack-list-mark, .social-link-list .youtube-list-mark { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; font-size: 1.3rem; color: var(--gc-blue); background: var(--gc-soft); border-radius: 50%; }
 .social-link-list strong { display: block; font-weight: 700; }
 .social-link-list small { display: block; font-size: .9375rem; font-weight: 400; line-height: 1.4; color: var(--gc-muted); }
 .contact-band { background: #fff; color: var(--gc-ink); text-align: left; }
