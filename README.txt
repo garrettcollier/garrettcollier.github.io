@@ -84,6 +84,16 @@ Local edits are not published until the repository's normal GitHub Pages workflo
 is used. The sitemap defines the public routes checked by npm run check; an
 unlisted local draft is not automatically added to the writing index or sitemap.
 
+Homepage latest writing:
+
+Keep the public policy and administration entries on /writing/ newest first.
+The homepage loads the first entry from that published list, including its title,
+summary, category, date, reading time, and article links. Publishing a new first
+entry updates the homepage feature without a separate homepage edit.
+assets/js/latest-writing.js performs this small enhancement; the static homepage
+article remains available when JavaScript is disabled or the request fails.
+Only entries included in the published Writing index can be selected.
+
 Social icon asset:
 
 assets/icons/substack.svg is the Substack symbol from Simple Icons:
